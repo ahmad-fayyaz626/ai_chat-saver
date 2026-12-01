@@ -1,0 +1,14 @@
+{
+  "name": "chatvault",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "build": "node scripts/build.mjs",
+    "package": "node scripts/package.mjs",
+    "lint": "eslint core adapters renderers extension ui",
+    "e2e": "node tests/browser.mjs"
+  }
+}
